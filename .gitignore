@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# App settings / secrets
+appsettings.json
+appsettings.*.json
+.env
+
+# Node (if applicable)
+node_modules/
